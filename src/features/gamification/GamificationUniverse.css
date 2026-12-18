@@ -1,0 +1,501 @@
+/* NeoPAT XP Universe — RPG Progression & Gamified Learning Styles */
+
+.xp-universe {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Hero Gaming Profile */
+.xp-hero {
+  position: relative;
+  border-radius: 18px;
+  padding: 26px 28px;
+  background: radial-gradient(circle at 85% 18%, rgba(6, 182, 212, 0.25), transparent 42%),
+    radial-gradient(circle at 15% 85%, rgba(124, 58, 237, 0.28), transparent 45%),
+    linear-gradient(135deg, #081236 0%, #0f172a 55%, #1e1b4b 100%);
+  color: #ffffff;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow: 0 16px 36px rgba(8, 18, 54, 0.24);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.xp-avatar-ring {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  border-radius: 999px;
+  padding: 4px;
+  background: conic-gradient(from 0deg, #06b6d4, #2563eb, #7c3aed, #06b6d4);
+  box-shadow: 0 0 24px rgba(6, 182, 212, 0.4);
+  flex-shrink: 0;
+}
+
+.xp-avatar-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: #f8fafc;
+  letter-spacing: 0.03em;
+}
+
+.xp-level-chip {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 2px solid #081236;
+  white-space: nowrap;
+}
+
+.xp-hero-center {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.xp-tier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  width: fit-content;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.xp-hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 800;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.xp-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.xp-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12.5px;
+  color: #cbd5e1;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.xp-bar-track {
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.xp-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.65);
+  transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.xp-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(115px, 1fr));
+  gap: 10px;
+}
+
+.xp-hero-stat {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.xp-hero-stat-label {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.xp-hero-stat-value {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Section Headers & Navigation Tabs */
+.xp-nav-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  padding: 8px;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+.xp-nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 15px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.xp-nav-pill:hover {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.xp-nav-pill.active {
+  background: linear-gradient(135deg, #081236 0%, #1d4ed8 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* Daily Quest Board */
+.xp-quest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.xp-quest-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.xp-quest-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  border-color: #93c5fd;
+}
+
+.xp-quest-card.claimed {
+  background: #f8fafc;
+  border-color: #bbf7d0;
+}
+
+.xp-quest-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.xp-quest-reward {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #eff6ff, #f3e8ff);
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  flex-shrink: 0;
+}
+
+.xp-quest-progress-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.xp-quest-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  transition: width 0.4s ease;
+}
+
+/* Streak Calendar & Heatmap */
+.xp-streak-fire {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #f97316;
+  animation: xpFirePulse 1.8s ease-in-out infinite;
+}
+
+@keyframes xpFirePulse {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 4px rgba(249, 115, 22, 0.5)); }
+  50% { transform: scale(1.12); filter: drop-shadow(0 0 10px rgba(249, 115, 22, 0.85)); }
+}
+
+.xp-week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.xp-week-day {
+  border-radius: 10px;
+  padding: 10px 6px;
+  text-align: center;
+  border: 1px solid var(--border-light);
+  background: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+}
+
+.xp-week-day.active {
+  background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+  border-color: #fdba74;
+  color: #c2410c;
+  font-weight: 700;
+}
+
+.xp-week-day.today {
+  box-shadow: 0 0 0 2px #2563eb;
+}
+
+.xp-heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(14, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.xp-heat-cell {
+  aspect-ratio: 1;
+  border-radius: 5px;
+  background: #e2e8f0;
+  transition: transform 0.12s ease;
+}
+
+.xp-heat-cell:hover {
+  transform: scale(1.15);
+}
+
+.xp-heat-cell.l1 { background: #7dd3fc; }
+.xp-heat-cell.l2 { background: #2563eb; }
+.xp-heat-cell.l3 { background: #7c3aed; }
+
+/* Achievement Universe Cards */
+.xp-ach-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.xp-ach-card {
+  position: relative;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.xp-ach-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.1);
+}
+
+.xp-ach-card.unlocked {
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+  border-color: #93c5fd;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.1);
+}
+
+.xp-ach-card.locked {
+  opacity: 0.78;
+  background: #f8fafc;
+}
+
+.xp-ach-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tier Progression Roadmap */
+.xp-tier-track {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.xp-tier-node {
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.xp-tier-node.reached {
+  background: #ffffff;
+  border-color: #60a5fa;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
+}
+
+.xp-tier-node.current {
+  background: linear-gradient(135deg, #081236 0%, #1e1b4b 100%);
+  color: #ffffff;
+  border-color: #38bdf8;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* Leaderboard Podium */
+.xp-podium {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-items: end;
+  margin-bottom: 16px;
+}
+
+.xp-podium-card {
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.xp-podium-card.rank-1 {
+  background: linear-gradient(180deg, #fefce8 0%, #ffffff 100%);
+  border-color: #facc15;
+  padding-top: 22px;
+  box-shadow: 0 10px 24px rgba(234, 179, 8, 0.16);
+}
+
+.xp-podium-card.rank-2 {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  border-color: #cbd5e1;
+}
+
+.xp-podium-card.rank-3 {
+  background: linear-gradient(180deg, #fff7ed 0%, #ffffff 100%);
+  border-color: #fdba74;
+}
+
+/* Celebration Overlay */
+.xp-celebration-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(8, 18, 54, 0.72);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.xp-celebration-card {
+  background: linear-gradient(135deg, #081236 0%, #1e1b4b 100%);
+  color: #ffffff;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 20px;
+  padding: 32px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+  animation: xpPopIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes xpPopIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width: 1024px) {
+  .xp-hero {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .xp-ach-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .xp-tier-track {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .xp-quest-grid,
+  .xp-ach-grid,
+  .xp-podium {
+    grid-template-columns: 1fr;
+  }
+  .xp-tier-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

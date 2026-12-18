@@ -1,0 +1,166 @@
+.qtype-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.qtype-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.qtype-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.qtype-diff-legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.qtype-diff-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.diff-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.diff-dot.easy {
+  background: #22c55e;
+}
+
+.diff-dot.medium {
+  background: #f59e0b;
+}
+
+.diff-dot.hard {
+  background: #ef4444;
+}
+
+.qtype-load-btn {
+  padding: 5px 12px;
+  font-size: 12px;
+}
+
+.spin-icon {
+  animation: spin360 0.8s linear infinite;
+}
+
+@keyframes spin360 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.qtype-table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+}
+
+.qtype-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.qtype-table th {
+  background: var(--bg-subtle);
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.qtype-table th:first-child {
+  text-align: left;
+}
+
+.qtype-table td {
+  padding: 10px 14px;
+  font-size: 12.5px;
+  text-align: center;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.qtype-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.qtype-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.qtype-name-col {
+  text-align: left !important;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.diff-pill-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.stat-pill.easy {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.stat-pill.medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.stat-pill.hard {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.stat-pill.not-viewed {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.stat-pill.skipped {
+  background: #f3e8ff;
+  color: #7e22ce;
+}
+
+.qtype-skeleton-bar {
+  height: 22px;
+  width: 100%;
+}

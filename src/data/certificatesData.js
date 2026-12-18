@@ -1,0 +1,63 @@
+export const STUDENT_CERTIFICATES = [
+  {
+    id: 'cert-1',
+    studentId: '19112022',
+    title: '2026 BlueOcean Completion Certificate',
+    category: 'Courses',
+    itemName: '2026 BlueOcean',
+    issuer: 'Sri Ramakrishna Institute of Technology • NeoPAT',
+    issueDate: '2026-08-31',
+    issueDateLabel: '31 Aug 2026',
+    certificateId: 'NP-SRIT-2026-BO-031',
+    validity: 'Lifetime Validity',
+    accentColor: '#2563eb',
+  },
+  {
+    id: 'cert-2',
+    studentId: '19112022',
+    title: 'DBMS & SQL Query Lab Excellence',
+    category: 'Labs',
+    itemName: '2027_DBMS & SQL Query Lab',
+    issuer: 'Sri Ramakrishna Institute of Technology • NeoPAT',
+    issueDate: '2026-04-20',
+    issueDateLabel: '20 Apr 2026',
+    certificateId: 'NP-SRIT-2026-DB-104',
+    validity: 'Lifetime Validity',
+    accentColor: '#0f766e',
+  },
+  {
+    id: 'cert-3',
+    studentId: '19112022',
+    title: 'Python Problem Solving Lab Certificate',
+    category: 'Labs',
+    itemName: '2027_Python Problem Solving Lab',
+    issuer: 'Sri Ramakrishna Institute of Technology • NeoPAT',
+    issueDate: '2025-12-15',
+    issueDateLabel: '15 Dec 2025',
+    certificateId: 'NP-SRIT-2025-PY-089',
+    validity: 'Lifetime Validity',
+    accentColor: '#1d4ed8',
+  },
+  {
+    id: 'cert-4',
+    studentId: '19112022',
+    title: 'TCS NQT Mock Assessment Achiever',
+    category: 'Assessments',
+    itemName: '2027_TCS NQT_Company Specific Mock Test',
+    issuer: 'Sri Ramakrishna Institute of Technology • NeoPAT',
+    issueDate: '2026-06-30',
+    issueDateLabel: '30 Jun 2026',
+    certificateId: 'NP-SRIT-2026-TCS-212',
+    validity: 'Valid till Dec 2027',
+    accentColor: '#7c3aed',
+  },
+];
+
+export function computeCertificatesSummary(certificates = []) {
+  return {
+    total: certificates.length,
+    courses: certificates.filter((c) => c.category === 'Courses').length,
+    labs: certificates.filter((c) => c.category === 'Labs').length,
+    assessments: certificates.filter((c) => c.category === 'Assessments').length,
+  };
+}

@@ -1,0 +1,1101 @@
+// Advanced Year-Wise Interactive Roadmap Curriculum
+// Each academic year has sequential milestones with LEARN, PRACTICE, ASSESS, and ANALYSE sections.
+
+export const ADVANCED_ROADMAP_CURRICULUM = {
+  1: {
+    year: 1,
+    title: 'First Year – Foundation Roadmap',
+    objective: 'Develop strong programming fundamentals.',
+    lmsIntegrationLabel: 'Integrated with Code Adventure & Programming Fundamentals',
+    milestones: [
+      {
+        id: 'y1-m1',
+        number: 1,
+        title: 'Programming Language Fundamentals',
+        objective: 'Master variables, data types, operators, I/O, and basic syntax.',
+        xpReward: 80,
+        lmsLinks: [
+          { label: 'Code Adventure', route: '/code-adventure' },
+          { label: 'Programming Fundamentals', route: '/courses/fundamentals' },
+        ],
+        learnItems: [
+          {
+            id: 'y1-m1-l1',
+            title: 'Introduction to Programming & Basic Syntax',
+            summary: 'Understand how compilers/interpreters execute instructions, statements, and comments.',
+            keyPoints: ['Source code vs machine code', 'Entry point (main / script)', 'Semicolons, indentation & blocks'],
+            xp: 15,
+          },
+          {
+            id: 'y1-m1-l2',
+            title: 'Variables and Data Types',
+            summary: 'Store and manipulate integers, floating-point numbers, characters, booleans, and strings.',
+            keyPoints: ['int, float, char, boolean, string', 'Variable naming & initialization', 'Type conversion'],
+            xp: 15,
+          },
+          {
+            id: 'y1-m1-l3',
+            title: 'Operators and Input/Output',
+            summary: 'Use arithmetic, relational, and assignment operators with standard input and output.',
+            keyPoints: ['+, -, *, /, % operators', '==, !=, <, > comparisons', 'Reading input & formatted output'],
+            xp: 15,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y1-m1-p1',
+            type: 'quiz',
+            title: 'Identify Data Types & Output Prediction',
+            topic: 'Data Types & Syntax',
+            xp: 20,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'Which data type is best suited to store a student CGPA like 8.75?',
+                options: ['int', 'float / double', 'char', 'boolean'],
+                answerIdx: 1,
+                explanation: 'Floating-point types (float/double) store decimal numbers accurately.',
+              },
+              {
+                id: 'q2',
+                prompt: 'What is the result of 17 % 5 in most programming languages?',
+                options: ['3', '2', '3.4', '5'],
+                answerIdx: 1,
+                explanation: 'The modulo operator (%) returns the remainder of integer division: 17 = 3*5 + 2.',
+              },
+            ],
+          },
+          {
+            id: 'y1-m1-p2',
+            type: 'coding',
+            title: 'Simple Coding: Sum & Average of Two Numbers',
+            topic: 'Basic Syntax & Operators',
+            xp: 25,
+            prompt: 'Write a function `solve(a, b)` that returns the sum of two numbers `a` and `b`.',
+            starterCode: 'function solve(a, b) {\n  // Return the sum of a and b\n  return a + b;\n}',
+            testCases: [
+              { input: [4, 6], expected: 10, label: 'solve(4, 6) => 10' },
+              { input: [15, 25], expected: 40, label: 'solve(15, 25) => 40' },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 1: Fundamentals & Syntax Assessment',
+          durationMinutes: 8,
+          passingScore: 60,
+          xp: 40,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Variables',
+              prompt: 'Which of the following is a valid variable name in Java/JS/Python?',
+              options: ['2total', 'student_score', 'class', 'my-var'],
+              answerIdx: 1,
+              explanation: 'Identifiers cannot start with digits, contain hyphens, or use reserved keywords.',
+            },
+            {
+              id: 'a2',
+              topic: 'Operators',
+              prompt: 'What does `x += 5` mean?',
+              options: ['x = 5', 'x = x + 5', 'x == 5', 'x + 5 == 0'],
+              answerIdx: 1,
+              explanation: '+= is a compound assignment operator that adds 5 to x.',
+            },
+            {
+              id: 'a3',
+              topic: 'Output Prediction',
+              prompt: 'What is printed by: `a = 10; b = 3; print(a // b)` (integer division)?',
+              options: ['3.33', '3', '1', '10'],
+              answerIdx: 1,
+              explanation: 'Integer division truncates the fractional part, leaving 3.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y1-m2',
+        number: 2,
+        title: 'Control Structures and Logic',
+        objective: 'Master conditional statements, loops, nested loops, and logical operators.',
+        xpReward: 90,
+        lmsLinks: [
+          { label: 'Code Adventure', route: '/code-adventure' },
+          { label: 'Logic & Debug Lab', route: '/logic-debugging-lab' },
+        ],
+        learnItems: [
+          {
+            id: 'y1-m2-l1',
+            title: 'Conditional Statements & Logical Operators',
+            summary: 'Control execution flow using if, else-if, else, switch, and && / || / !.',
+            keyPoints: ['Branching logic', 'Short-circuit evaluation', 'Truth tables'],
+            xp: 15,
+          },
+          {
+            id: 'y1-m2-l2',
+            title: 'Loops & Nested Loops',
+            summary: 'Automate repetition with for, while, do-while, break, continue, and 2D patterns.',
+            keyPoints: ['Loop initialization, condition & update', 'Nested loop complexity', 'Pattern printing'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y1-m2-p1',
+            type: 'quiz',
+            title: 'Loop Dry-Run & Output Prediction',
+            topic: 'Loops & Logic',
+            xp: 20,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'How many times does `for(let i = 1; i <= 5; i += 2)` execute?',
+                options: ['2 times', '3 times', '4 times', '5 times'],
+                answerIdx: 1,
+                explanation: 'i takes values 1, 3, 5 — total 3 iterations.',
+              },
+              {
+                id: 'q2',
+                prompt: 'Which condition checks if `n` is both positive AND even?',
+                options: ['n > 0 || n % 2 === 0', 'n > 0 && n % 2 === 0', 'n >= 0 && n % 2 === 1', 'n < 0 && n % 2 === 0'],
+                answerIdx: 1,
+                explanation: 'Both conditions must hold, so logical AND (&&) is required.',
+              },
+            ],
+          },
+          {
+            id: 'y1-m2-p2',
+            type: 'coding',
+            title: 'Number Logic: Sum of 1 to N',
+            topic: 'Loops',
+            xp: 25,
+            prompt: 'Write `solve(n)` that returns the sum of integers from 1 to `n`.',
+            starterCode: 'function solve(n) {\n  let sum = 0;\n  for (let i = 1; i <= n; i++) {\n    sum += i;\n  }\n  return sum;\n}',
+            testCases: [
+              { input: [5], expected: 15, label: 'solve(5) => 15' },
+              { input: [10], expected: 55, label: 'solve(10) => 55' },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 2: Control Structures & Logic Test',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 45,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Nested Loops',
+              prompt: 'An outer loop runs 4 times and an inner loop runs 3 times. How many total inner iterations occur?',
+              options: ['7', '12', '4', '16'],
+              answerIdx: 1,
+              explanation: 'Total iterations = 4 * 3 = 12.',
+            },
+            {
+              id: 'a2',
+              topic: 'Conditionals',
+              prompt: 'Which statement immediately exits the current loop?',
+              options: ['continue', 'break', 'skip', 'else'],
+              answerIdx: 1,
+              explanation: '`break` exits the innermost loop immediately.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y1-m3',
+        number: 3,
+        title: 'Functions and Problem Solving',
+        objective: 'Write modular functions, understand recursion fundamentals, and basic algorithms.',
+        xpReward: 100,
+        lmsLinks: [
+          { label: 'Interactive Coding Lab', route: '/interactive-coding-lab' },
+          { label: 'Open IDE', route: '/ide' },
+        ],
+        learnItems: [
+          {
+            id: 'y1-m3-l1',
+            title: 'Functions, Parameters & Return Values',
+            summary: 'Decompose problems into reusable functions with clean inputs and outputs.',
+            keyPoints: ['Parameters vs arguments', 'Return values', 'Local vs global scope'],
+            xp: 20,
+          },
+          {
+            id: 'y1-m3-l2',
+            title: 'Recursion & Basic Algorithms',
+            summary: 'Solve problems by breaking them into base cases and recursive calls.',
+            keyPoints: ['Base case prevents infinite recursion', 'Call stack', 'Factorial & Fibonacci'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y1-m3-p1',
+            type: 'coding',
+            title: 'Recursive / Iterative Factorial',
+            topic: 'Functions & Recursion',
+            xp: 30,
+            prompt: 'Write `solve(n)` returning `n!` (factorial of `n`, where `0! = 1`).',
+            starterCode: 'function solve(n) {\n  if (n <= 1) return 1;\n  return n * solve(n - 1);\n}',
+            testCases: [
+              { input: [5], expected: 120, label: 'solve(5) => 120' },
+              { input: [0], expected: 1, label: 'solve(0) => 1' },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 3: Functions & Algorithms Test',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Recursion',
+              prompt: 'What happens if a recursive function lacks a base case?',
+              options: ['Returns 0', 'Stack overflow / infinite recursion', 'Compiles faster', 'Skips execution'],
+              answerIdx: 1,
+              explanation: 'Without a terminating base case, calls exhaust the call stack.',
+            },
+            {
+              id: 'a2',
+              topic: 'Functions',
+              prompt: 'What is the purpose of a `return` statement?',
+              options: ['Declare a variable', 'Send a value back to the caller', 'Start a loop', 'Import a library'],
+              answerIdx: 1,
+              explanation: '`return` exits the function and passes a result back to the caller.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y1-m4',
+        number: 4,
+        title: 'Small Practical Projects',
+        objective: 'Apply programming fundamentals to build small practical applications.',
+        xpReward: 120,
+        lmsLinks: [
+          { label: 'Code Adventure', route: '/code-adventure' },
+        ],
+        learnItems: [
+          {
+            id: 'y1-m4-l1',
+            title: 'Project Fundamentals & Problem Identification',
+            summary: 'Plan inputs, core logic, edge cases, and user interaction for a small application.',
+            keyPoints: ['Defining scope', 'Breaking features into functions', 'Testing edge cases'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y1-m4-p1',
+            type: 'project',
+            title: 'Guided Mini-Project: Student Grade / Expense Calculator',
+            topic: 'Practical Application',
+            xp: 40,
+            checklist: [
+              'Accept user inputs cleanly with validation',
+              'Compute totals/averages using modular functions',
+              'Display formatted summary output',
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 4: Project Knowledge Quiz',
+          durationMinutes: 8,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Project Design',
+              prompt: 'Why should you test edge cases like empty input or zero?',
+              options: ['To make code longer', 'To prevent runtime crashes and wrong results', 'To avoid using functions', 'Only for UI colors'],
+              answerIdx: 1,
+              explanation: 'Edge-case testing ensures robustness under unexpected inputs.',
+            },
+            {
+              id: 'a2',
+              topic: 'Modularity',
+              prompt: 'Separating input handling, calculation, and display into functions improves:',
+              options: ['Readability and maintainability', 'Syntax errors', 'Memory leaks', 'Compilation time only'],
+              answerIdx: 0,
+              explanation: 'Modular code is easier to debug, test, and reuse.',
+            },
+          ],
+        },
+      },
+    ],
+  },
+
+  2: {
+    year: 2,
+    title: 'Second Year – Technical Development Roadmap',
+    objective: 'Build strong computer science and technical skills.',
+    lmsIntegrationLabel: 'Integrated with CodeX Lab & Core CS Practice',
+    milestones: [
+      {
+        id: 'y2-m1',
+        number: 1,
+        title: 'Data Structures and Algorithms',
+        objective: 'Master Arrays, Strings, Linked Lists, Stacks, Queues, Searching, Sorting, and Complexity.',
+        xpReward: 100,
+        lmsLinks: [
+          { label: 'CodeX Lab (DSA Arena)', route: '/codex-lab' },
+          { label: 'Practice & Track', route: '/practice-tracker' },
+        ],
+        learnItems: [
+          {
+            id: 'y2-m1-l1',
+            title: 'Arrays, Strings & Complexity Analysis',
+            summary: 'Analyze Big-O time/space complexity and solve two-pointer & sliding window problems.',
+            keyPoints: ['O(1), O(log n), O(n), O(n log n)', 'In-place array operations', 'String frequency maps'],
+            xp: 20,
+          },
+          {
+            id: 'y2-m1-l2',
+            title: 'Linked Lists, Stacks, Queues & Sorting',
+            summary: 'Understand linear ADTs, binary search, MergeSort, and QuickSort.',
+            keyPoints: ['LIFO vs FIFO', 'Binary Search O(log n)', 'Divide & Conquer sorting'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y2-m1-p1',
+            type: 'coding',
+            title: 'DSA Coding: Find Maximum Element in Array',
+            topic: 'Arrays',
+            xp: 30,
+            prompt: 'Write `solve(arr)` that returns the maximum number in a non-empty array `arr`.',
+            starterCode: 'function solve(arr) {\n  let max = arr[0];\n  for (let i = 1; i < arr.length; i++) {\n    if (arr[i] > max) max = arr[i];\n  }\n  return max;\n}',
+            testCases: [
+              { input: [[3, 9, 2, 14, 5]], expected: 14, label: 'solve([3,9,2,14,5]) => 14' },
+              { input: [[-5, -1, -9]], expected: -1, label: 'solve([-5,-1,-9]) => -1' },
+            ],
+          },
+          {
+            id: 'y2-m1-p2',
+            type: 'quiz',
+            title: 'DSA Complexity & Output Quiz',
+            topic: 'Algorithms',
+            xp: 20,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'What is the worst-case time complexity of Binary Search on a sorted array of size N?',
+                options: ['O(1)', 'O(log N)', 'O(N)', 'O(N log N)'],
+                answerIdx: 1,
+                explanation: 'Binary search halves the search space each step: O(log N).',
+              },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 1: DSA & Algorithms Assessment',
+          durationMinutes: 12,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Stacks',
+              prompt: 'Which data structure is used for function call management and undo operations?',
+              options: ['Queue', 'Stack', 'Graph', 'Heap'],
+              answerIdx: 1,
+              explanation: 'Stacks follow LIFO, matching nested calls and undo history.',
+            },
+            {
+              id: 'a2',
+              topic: 'Sorting',
+              prompt: 'Which sorting algorithm has guaranteed O(N log N) worst-case time?',
+              options: ['Bubble Sort', 'Insertion Sort', 'Merge Sort', 'Selection Sort'],
+              answerIdx: 2,
+              explanation: 'Merge Sort always splits and merges in O(N log N).',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y2-m2',
+        number: 2,
+        title: 'Core Computer Science',
+        objective: 'Strengthen OOP, DBMS, Operating Systems, and Computer Networks.',
+        xpReward: 100,
+        lmsLinks: [
+          { label: 'CodeX Lab (OS/Network)', route: '/codex-lab' },
+          { label: 'Practice & Track', route: '/practice-tracker' },
+        ],
+        learnItems: [
+          {
+            id: 'y2-m2-l1',
+            title: 'OOP & DBMS Essentials',
+            summary: 'Encapsulation, inheritance, polymorphism, SQL joins, keys, and ACID properties.',
+            keyPoints: ['4 pillars of OOP', '1NF, 2NF, 3NF Normalization', 'INNER & LEFT JOIN'],
+            xp: 20,
+          },
+          {
+            id: 'y2-m2-l2',
+            title: 'Operating Systems & Computer Networks',
+            summary: 'Processes, threads, deadlocks, scheduling, TCP/IP, HTTP, and DNS.',
+            keyPoints: ['4 deadlock conditions', 'Paging & virtual memory', 'OSI 7 layers'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y2-m2-p1',
+            type: 'quiz',
+            title: 'Core CS & SQL Practice',
+            topic: 'DBMS & OS',
+            xp: 25,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'Which SQL keyword combines rows from two tables based on a related column?',
+                options: ['GROUP BY', 'JOIN', 'HAVING', 'ORDER BY'],
+                answerIdx: 1,
+                explanation: 'JOIN links rows across tables using foreign/primary keys.',
+              },
+              {
+                id: 'q2',
+                prompt: 'Which protocol resolves domain names like example.com to IP addresses?',
+                options: ['DNS', 'FTP', 'SMTP', 'ARP'],
+                answerIdx: 0,
+                explanation: 'DNS (Domain Name System) translates hostnames to IP addresses.',
+              },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 2: Core CS Assessment',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'OOP',
+              prompt: 'Hiding internal state and requiring interaction through public methods is:',
+              options: ['Polymorphism', 'Encapsulation', 'Inheritance', 'Overloading'],
+              answerIdx: 1,
+              explanation: 'Encapsulation bundles data and restricts direct external mutation.',
+            },
+            {
+              id: 'a2',
+              topic: 'OS',
+              prompt: 'Threads within the same process share:',
+              options: ['Heap & Code segment', 'Separate OS processes', 'Different PIDs', 'Nothing at all'],
+              answerIdx: 0,
+              explanation: 'Threads share memory space (code, data, heap) while having own stack/registers.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y2-m3',
+        number: 3,
+        title: 'Technical Domain Exploration',
+        objective: 'Explore Web Development, App Development, and AI/ML fundamentals.',
+        xpReward: 90,
+        lmsLinks: [
+          { label: 'CodeX Lab', route: '/codex-lab' },
+          { label: 'Project Studio', route: '/project-studio' },
+        ],
+        learnItems: [
+          {
+            id: 'y2-m3-l1',
+            title: 'Web, Mobile & AI/ML Landscape',
+            summary: 'Compare frontend/backend web stacks, mobile apps, and supervised ML workflows.',
+            keyPoints: ['HTML/CSS/JS & REST APIs', 'Cross-platform mobile', 'Training vs evaluation in ML'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y2-m3-p1',
+            type: 'quiz',
+            title: 'Domain Concepts Check',
+            topic: 'Web & AI/ML',
+            xp: 20,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'Which HTTP method is standard for retrieving data from a REST API?',
+                options: ['POST', 'GET', 'DELETE', 'PATCH'],
+                answerIdx: 1,
+                explanation: 'GET requests retrieve representations of resources without side effects.',
+              },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 3: Domain Knowledge Assessment',
+          durationMinutes: 8,
+          passingScore: 60,
+          xp: 45,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Web Dev',
+              prompt: 'JSON stands for:',
+              options: ['Java Source Object Name', 'JavaScript Object Notation', 'Joined SQL Object Node', 'None'],
+              answerIdx: 1,
+              explanation: 'JSON is the standard lightweight data-interchange format for web APIs.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y2-m4',
+        number: 4,
+        title: 'First Certification and Mini Project',
+        objective: 'Prepare for your first technical certification and deliver a database-backed mini project.',
+        xpReward: 120,
+        lmsLinks: [
+          { label: 'Pro Courses', route: '/professional-courses' },
+          { label: 'Project Studio', route: '/project-studio' },
+        ],
+        learnItems: [
+          {
+            id: 'y2-m4-l1',
+            title: 'Certification & Mini Project Planning',
+            summary: 'Structure a CRUD mini-project and review certification exam objectives.',
+            keyPoints: ['Schema design', 'Error handling', 'Certification mock practice'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y2-m4-p1',
+            type: 'project',
+            title: 'Mini Project Delivery & Certification Prep',
+            topic: 'Mini Project',
+            xp: 40,
+            checklist: [
+              'Design clean relational schema or state model',
+              'Implement core CRUD operations',
+              'Document setup steps & screenshots',
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 4: Certification Readiness Test',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 55,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Architecture',
+              prompt: 'In a 3-tier application, which layer handles business rules?',
+              options: ['Presentation Layer', 'Application / Logic Layer', 'Physical Disk', 'CSS Stylesheet'],
+              answerIdx: 1,
+              explanation: 'The application layer encapsulates business logic between UI and database.',
+            },
+          ],
+        },
+      },
+    ],
+  },
+
+  3: {
+    year: 3,
+    title: 'Third Year – Practical Experience Roadmap',
+    objective: 'Prepare students for industry-level experience.',
+    lmsIntegrationLabel: 'Integrated with Career Studio, CodeX Lab & Internships',
+    milestones: [
+      {
+        id: 'y3-m1',
+        number: 1,
+        title: 'Career and Domain Selection',
+        objective: 'Explore tech career paths, understand job roles, and pick your specialization.',
+        xpReward: 100,
+        lmsLinks: [
+          { label: 'Career Studio', route: '/career-studio' },
+          { label: 'CodeX Lab', route: '/codex-lab' },
+        ],
+        learnItems: [
+          {
+            id: 'y3-m1-l1',
+            title: 'Industry Roles & Specialization Tracks',
+            summary: 'Compare Full-Stack Engineer, Backend/Cloud Engineer, Data Scientist, and Security Analyst roles.',
+            keyPoints: ['Role skill matrices', 'Portfolio expectations', 'Choosing a primary + secondary skill'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y3-m1-p1',
+            type: 'quiz',
+            title: 'Specialization & System Readiness Check',
+            topic: 'Domain Selection',
+            xp: 25,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'Which skill pairing is most central to Full-Stack Web Engineering?',
+                options: ['React/JS + REST APIs + SQL', 'Assembly + VHDL', 'Photoshop only', 'BIOS scripting'],
+                answerIdx: 0,
+                explanation: 'Full-stack roles combine frontend UI, backend APIs, and database persistence.',
+              },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 1: Domain Readiness Evaluation',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'APIs',
+              prompt: 'Which HTTP status code indicates a resource was successfully created?',
+              options: ['200', '201', '404', '500'],
+              answerIdx: 1,
+              explanation: '201 Created is returned when a POST request creates a new resource.',
+            },
+            {
+              id: 'a2',
+              topic: 'Databases',
+              prompt: 'Adding an index on a frequently queried SQL column primarily speeds up:',
+              options: ['SELECT lookups', 'INSERT speed', 'Disk formatting', 'CSS rendering'],
+              answerIdx: 0,
+              explanation: 'Indexes accelerate read lookups using B-Tree/Hash structures.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y3-m2',
+        number: 2,
+        title: 'Internship Preparation',
+        objective: 'Master the internship application process, resume fundamentals, and interview basics.',
+        xpReward: 110,
+        lmsLinks: [
+          { label: 'Internships Portal', route: '/internships' },
+          { label: 'Student Profile & Resume', route: '/profile' },
+        ],
+        learnItems: [
+          {
+            id: 'y3-m2-l1',
+            title: 'ATS Resume Fundamentals & Outreach',
+            summary: 'Write impact-driven bullet points using Action Verb + Tech + Measurable Outcome.',
+            keyPoints: ['1-page clean layout', 'Quantified project impact', 'Tailoring to job descriptions'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y3-m2-p1',
+            type: 'project',
+            title: 'Internship Resume & Application Checklist',
+            topic: 'Internship Prep',
+            xp: 35,
+            checklist: [
+              'Updated resume with 2+ technical projects',
+              'Verified LinkedIn & GitHub links in NeoPAT Profile',
+              'Applied or shortlisted 2+ internship roles',
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 2: Internship Interview Assessment',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Resume',
+              prompt: 'Which resume bullet is strongest for a software internship?',
+              options: [
+                'Worked on a website.',
+                'Built a React + Node.js attendance tracker reducing manual entry by 60%.',
+                'Knows Java and HTML.',
+                'Did college project.',
+              ],
+              answerIdx: 1,
+              explanation: 'Specific stack + measurable impact demonstrates real engineering value.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y3-m3',
+        number: 3,
+        title: 'Bigger Projects',
+        objective: 'Apply software architecture, Git/GitHub workflows, testing, and debugging to larger projects.',
+        xpReward: 120,
+        lmsLinks: [
+          { label: 'Career Studio Capstones', route: '/career-studio' },
+          { label: 'Open IDE', route: '/ide' },
+        ],
+        learnItems: [
+          {
+            id: 'y3-m3-l1',
+            title: 'Software Architecture, Git & Testing',
+            summary: 'Use feature branches, pull requests, modular services, and unit/integration testing.',
+            keyPoints: ['Git branching & merge workflows', 'Separation of concerns', 'Automated test assertions'],
+            xp: 25,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y3-m3-p1',
+            type: 'coding',
+            title: 'Algorithmic Utility: Deduplicate & Sort Array',
+            topic: 'Clean Engineering',
+            xp: 30,
+            prompt: 'Write `solve(arr)` returning a sorted array of unique numbers from `arr`.',
+            starterCode: 'function solve(arr) {\n  return Array.from(new Set(arr)).sort((a, b) => a - b);\n}',
+            testCases: [
+              { input: [[4, 2, 4, 1, 2]], expected: [1, 2, 4], label: 'solve([4,2,4,1,2]) => [1,2,4]' },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 3: Architecture & Git Assessment',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 55,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Git',
+              prompt: 'Which Git command creates and switches to a new branch in modern Git?',
+              options: ['git merge -b', 'git checkout -b feature/x', 'git push origin', 'git init'],
+              answerIdx: 1,
+              explanation: '`git checkout -b <name>` (or `git switch -c`) creates and switches to a branch.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y3-m4',
+        number: 4,
+        title: 'Technical Portfolio',
+        objective: 'Organize GitHub repositories, write clear READMEs, and prepare technical demos.',
+        xpReward: 110,
+        lmsLinks: [
+          { label: 'Student Portfolio', route: '/profile' },
+          { label: 'Career Studio', route: '/career-studio' },
+        ],
+        learnItems: [
+          {
+            id: 'y3-m4-l1',
+            title: 'GitHub Best Practices & Project Documentation',
+            summary: 'Write clear READMEs with architecture diagrams, setup commands, and live demo notes.',
+            keyPoints: ['Pinned repositories', 'Clean commit history', '2-minute project walkthrough'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y3-m4-p1',
+            type: 'project',
+            title: 'Portfolio & GitHub Polish',
+            topic: 'Portfolio',
+            xp: 35,
+            checklist: [
+              'Added README & tech stack to top 2 projects',
+              'Synced projects to NeoPAT Student Portfolio',
+              'Prepared 2-minute architecture demo script',
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 4: Portfolio Readiness Test',
+          durationMinutes: 8,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Documentation',
+              prompt: 'What should every technical project README include first?',
+              options: ['Only raw CSS', 'Project overview, features, tech stack & setup steps', 'Passwords', 'Node_modules'],
+              answerIdx: 1,
+              explanation: 'Recruiters and reviewers look for clear problem statement, stack, and run steps.',
+            },
+          ],
+        },
+      },
+    ],
+  },
+
+  4: {
+    year: 4,
+    title: 'Fourth Year – Placement Preparation Roadmap',
+    objective: 'Become placement ready.',
+    lmsIntegrationLabel: 'Integrated with Company Prep Hub, Practice & Track, Eligibility & Drives',
+    milestones: [
+      {
+        id: 'y4-m1',
+        number: 1,
+        title: 'Mock Interview Preparation',
+        objective: 'Master technical interviews, HR behavioral questions, and communication clarity.',
+        xpReward: 110,
+        lmsLinks: [
+          { label: 'Practice & Track (Interview)', route: '/practice-tracker' },
+          { label: 'TechDetective', route: '/techdetective' },
+        ],
+        learnItems: [
+          {
+            id: 'y4-m1-l1',
+            title: 'Technical & HR Interview Frameworks',
+            summary: 'Use STAR for behavioral answers and think-aloud problem solving for technical rounds.',
+            keyPoints: ['STAR: Situation, Task, Action, Result', 'Clarifying constraints first', 'Complexity trade-offs'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y4-m1-p1',
+            type: 'quiz',
+            title: 'Interview Strategy & HR Scenarios',
+            topic: 'Interview Prep',
+            xp: 25,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'When given an ambiguous coding problem in an interview, what should you do FIRST?',
+                options: ['Start typing immediately', 'Ask clarifying questions on constraints & edge cases', 'Stay silent', 'Ask for the answer'],
+                answerIdx: 1,
+                explanation: 'Clarifying constraints shows senior engineering communication and prevents wrong assumptions.',
+              },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 1: Technical & HR Readiness Check',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 55,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Behavioral',
+              prompt: 'In the STAR method, what does "R" stand for?',
+              options: ['Reason', 'Result', 'Review', 'Role'],
+              answerIdx: 1,
+              explanation: 'Result highlights the measurable outcome and what you learned.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y4-m2',
+        number: 2,
+        title: 'Company-wise Preparation',
+        objective: 'Target company recruitment patterns, eligibility criteria, and company-specific mocks.',
+        xpReward: 120,
+        lmsLinks: [
+          { label: 'Company Prep Hub', route: '/company-prep' },
+          { label: 'Eligibility Matcher', route: '/eligibility' },
+        ],
+        learnItems: [
+          {
+            id: 'y4-m2-l1',
+            title: 'Product vs Enterprise IT Selection Patterns',
+            summary: 'Align preparation to Zoho/Amazon DSA rounds vs TCS/Infosys NQT aptitude & pseudocode.',
+            keyPoints: ['Eligibility criteria tracking', 'Round-by-round pattern', 'Skill gap closure'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y4-m2-p1',
+            type: 'quiz',
+            title: 'Company Pattern & Eligibility Drill',
+            topic: 'Company Prep',
+            xp: 25,
+            questions: [
+              {
+                id: 'q1',
+                prompt: 'Which round type is heavily emphasized in Zoho-style product recruitment?',
+                options: ['Short & Advanced C/Java/DSA Programming Rounds', 'Typing speed only', 'Group dance', 'None'],
+                answerIdx: 0,
+                explanation: 'Product companies prioritize hands-on problem solving and clean application logic.',
+              },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 2: Company Assessment Simulation',
+          durationMinutes: 10,
+          passingScore: 60,
+          xp: 60,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'SQL & DSA',
+              prompt: 'Which SQL clause filters aggregated groups?',
+              options: ['WHERE', 'HAVING', 'LIMIT', 'OFFSET'],
+              answerIdx: 1,
+              explanation: 'HAVING filters groups after GROUP BY aggregation.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y4-m3',
+        number: 3,
+        title: 'Aptitude and Coding Practice',
+        objective: 'Achieve high speed and accuracy in timed aptitude, DSA coding, and technical MCQs.',
+        xpReward: 130,
+        lmsLinks: [
+          { label: 'Practice & Track', route: '/practice-tracker' },
+          { label: 'Gamification & Streaks', route: '/gamification' },
+        ],
+        learnItems: [
+          {
+            id: 'y4-m3-l1',
+            title: 'Speed & Accuracy Strategies for Placement Tests',
+            summary: 'Time-box quantitative questions and handle edge cases systematically in coding rounds.',
+            keyPoints: ['60-second rule per MCQ', 'Sliding window & HashMap patterns', 'Dry-run before submit'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y4-m3-p1',
+            type: 'coding',
+            title: 'Placement Coding: Two Sum Indices',
+            topic: 'Arrays & Hashing',
+            xp: 35,
+            prompt: 'Write `solve(nums, target)` returning `[i, j]` of two indices whose values sum to `target`.',
+            starterCode: 'function solve(nums, target) {\n  const map = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const need = target - nums[i];\n    if (map.has(need)) return [map.get(need), i];\n    map.set(nums[i], i);\n  }\n  return [];\n}',
+            testCases: [
+              { input: [[2, 7, 11, 15], 9], expected: [0, 1], label: 'solve([2,7,11,15], 9) => [0,1]' },
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 3: Timed Aptitude & Coding Test',
+          durationMinutes: 12,
+          passingScore: 60,
+          xp: 65,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Quantitative',
+              prompt: 'A train 150m long passes a pole in 15 seconds. Its speed in km/hr is:',
+              options: ['36 km/hr', '45 km/hr', '54 km/hr', '60 km/hr'],
+              answerIdx: 0,
+              explanation: 'Speed = 150/15 = 10 m/s = 10 * 18/5 = 36 km/hr.',
+            },
+            {
+              id: 'a2',
+              topic: 'DSA',
+              prompt: 'HashMap average lookup time complexity is:',
+              options: ['O(1)', 'O(log N)', 'O(N)', 'O(N^2)'],
+              answerIdx: 0,
+              explanation: 'Hash tables provide O(1) expected lookup time.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y4-m4',
+        number: 4,
+        title: 'Resume and Portfolio Preparation',
+        objective: 'Finalize ATS-ready resume, GitHub portfolio, and project presentation.',
+        xpReward: 110,
+        lmsLinks: [
+          { label: 'Student Profile & Portfolio', route: '/profile' },
+        ],
+        learnItems: [
+          {
+            id: 'y4-m4-l1',
+            title: 'Final-Year Resume & Project Defense',
+            summary: 'Align resume keywords with target roles and prepare deep-dive answers on your capstone.',
+            keyPoints: ['Zero typos & 1-page format', 'Architecture trade-offs', 'Live project links'],
+            xp: 20,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y4-m4-p1',
+            type: 'project',
+            title: 'Final Resume & GitHub Audit Checklist',
+            topic: 'Resume & Portfolio',
+            xp: 35,
+            checklist: [
+              'Resume reviewed with quantified metrics',
+              'Top 3 GitHub repos pinned with READMEs',
+              'Capstone demo & architecture slides ready',
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 4: Resume & Portfolio Evaluation',
+          durationMinutes: 8,
+          passingScore: 60,
+          xp: 50,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Portfolio',
+              prompt: 'When presenting your final-year project, interviewers care most about:',
+              options: ['Your specific contribution & technical decisions', 'Font color', 'Number of slides', 'Repeating textbook definitions'],
+              answerIdx: 0,
+              explanation: 'Interviewers evaluate ownership, problem-solving, and architectural reasoning.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'y4-m5',
+        number: 5,
+        title: 'Placement Drive Preparation',
+        objective: 'Execute full placement simulations and participate in eligible campus drives.',
+        xpReward: 150,
+        lmsLinks: [
+          { label: 'Placement Drives', route: '/drives' },
+          { label: 'Placement Readiness', route: '/readiness' },
+          { label: 'Eligibility Matcher', route: '/eligibility' },
+        ],
+        learnItems: [
+          {
+            id: 'y4-m5-l1',
+            title: 'Drive Day Strategy & Final Readiness',
+            summary: 'Manage multi-round drive days, stay calm under time pressure, and review company notes.',
+            keyPoints: ['Pre-drive checklist', 'Post-round reflection', 'Offer & conversion readiness'],
+            xp: 25,
+          },
+        ],
+        practiceItems: [
+          {
+            id: 'y4-m5-p1',
+            type: 'project',
+            title: 'Placement Drive Readiness Checklist',
+            topic: 'Placement Drives',
+            xp: 40,
+            checklist: [
+              'Checked Eligible Companies in Eligibility Matcher',
+              'Completed at least 1 Company Prep Hub sample test',
+              'Registered for upcoming eligible placement drives',
+            ],
+          },
+        ],
+        assessment: {
+          title: 'Milestone 5: Final Placement Readiness Test',
+          durationMinutes: 12,
+          passingScore: 60,
+          xp: 75,
+          questions: [
+            {
+              id: 'a1',
+              topic: 'Placement Strategy',
+              prompt: 'What is the best way to handle a tough round you felt unsure about?',
+              options: ['Leave the drive', 'Stay composed, note weak topics & prepare for the next round/drive', 'Stop coding', 'Ignore feedback'],
+              answerIdx: 1,
+              explanation: 'Continuous iteration and composure across drives maximize placement outcomes.',
+            },
+          ],
+        },
+      },
+    ],
+  },
+};

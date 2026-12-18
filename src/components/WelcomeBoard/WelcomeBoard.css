@@ -1,0 +1,163 @@
+/* Dark Navy Welcome Banner + Overlapping Stat Cards */
+.welcome-banner-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome-navy-banner {
+  background: linear-gradient(120deg, #021652 0%, #04206e 55%, #0935a8 100%);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 24px 28px 58px;
+  box-shadow: 0 6px 20px rgba(2, 22, 82, 0.18);
+}
+
+.welcome-stage-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.welcome-stage-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(250, 204, 21, 0.18);
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  color: #fde047;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.welcome-stage-subchip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.welcome-greeting {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.welcome-name-highlight {
+  color: #facc15;
+  letter-spacing: 0.02em;
+}
+
+.welcome-subline {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.5;
+}
+
+.welcome-luck {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-top: 8px;
+}
+
+.welcome-stats-overlap {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 0 18px;
+  margin-top: -34px;
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-stat-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.welcome-stat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.welcome-stat-icon.slate {
+  background: #eff2f8;
+  color: #1e293b;
+}
+
+.welcome-stat-icon.indigo {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.welcome-stat-icon.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.welcome-stat-icon.red {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.welcome-stat-icon.amber {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.welcome-stat-val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.welcome-stat-label {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+@media (max-width: 1024px) {
+  .welcome-stats-overlap {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .welcome-navy-banner {
+    padding: 20px 18px 44px;
+  }
+  .welcome-stats-overlap {
+    grid-template-columns: 1fr;
+    padding: 0 8px;
+  }
+}
