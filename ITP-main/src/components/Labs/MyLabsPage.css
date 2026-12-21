@@ -1,0 +1,338 @@
+.my-labs-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.labs-layout-grid {
+  display: grid;
+  grid-template-columns: 2.35fr 0.95fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.labs-main-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.labs-recent-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.labs-recent-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  flex: 1;
+}
+
+.lab-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.lab-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--primary-blue-border);
+}
+
+.lab-card.lab-status-expired {
+  background: #fcfcfd;
+}
+
+.lab-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lab-card-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.12);
+}
+
+.lab-status-pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.lab-status-pill.active {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.lab-status-pill.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.lab-status-pill.expired {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.lab-card-heading-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.lab-cat-tag {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.lab-card-title {
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+  min-height: 36px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.lab-validity-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+}
+
+.lab-validity-text.active {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+.lab-validity-text.completed {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.lab-validity-text.expired {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.lab-progress-pct {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.lab-progress-track {
+  width: 100%;
+  height: 6px;
+  background: #e5e9f2;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.lab-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.lab-progress-fill.active {
+  background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+}
+
+.lab-progress-fill.completed {
+  background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%);
+}
+
+.lab-progress-fill.expired {
+  background: #94a3b8;
+}
+
+.lab-counts-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-light);
+}
+
+.lab-count-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  color: var(--text-muted);
+}
+
+.lab-count-item strong {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.lab-count-item span {
+  display: block;
+  font-size: 10.5px;
+}
+
+.lab-dates-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-light);
+}
+
+.lab-date-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  color: var(--text-muted);
+}
+
+.lab-date-item strong {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.lab-date-item span {
+  display: block;
+  font-size: 10px;
+}
+
+.lab-open-arrow {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--bg-subtle);
+  color: var(--primary-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.lab-card:hover .lab-open-arrow {
+  background: var(--primary-blue);
+  color: #ffffff;
+  transform: translateX(2px);
+}
+
+/* Labs & Badges Panel */
+.labs-badges-panel {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 18px;
+}
+
+.labs-badges-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.labs-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+}
+
+.labs-badge-row.blue-tint {
+  background: #f8fbff;
+}
+.labs-badge-row.green-tint {
+  background: #f6fef9;
+}
+.labs-badge-row.indigo-tint {
+  background: #f8f9ff;
+}
+.labs-badge-row.amber-tint {
+  background: #fffdf5;
+}
+
+.labs-badge-skeleton {
+  height: 48px;
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+.labs-summary-state.error {
+  padding: 14px;
+  font-size: 12.5px;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.labs-title-pills {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.labs-title-pills .mc-section-title {
+  margin-bottom: 0;
+}
+
+.labs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+@media (max-width: 1200px) {
+  .labs-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .labs-recent-cards,
+  .labs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .labs-recent-cards,
+  .labs-grid {
+    grid-template-columns: 1fr;
+  }
+}

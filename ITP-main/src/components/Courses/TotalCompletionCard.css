@@ -1,0 +1,101 @@
+.total-completion-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.total-completion-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  align-items: center;
+}
+
+.total-ring-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.total-ring-wrap {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+}
+
+.total-ring-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.total-ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 12px;
+}
+
+.total-ring-center strong {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.total-ring-center span {
+  font-size: 10px;
+  color: var(--text-muted);
+  line-height: 1.2;
+  margin-top: 2px;
+}
+
+.total-ring-legend {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.total-legend-row {
+  display: grid;
+  grid-template-columns: 9px 1fr auto auto;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.total-legend-name {
+  color: var(--text-secondary);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.total-legend-pct {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.total-legend-cnt {
+  color: var(--text-muted);
+  font-weight: 600;
+  min-width: 16px;
+  text-align: right;
+}
+
+@media (max-width: 1180px) {
+  .total-completion-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .total-ring-block {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

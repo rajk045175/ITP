@@ -1,0 +1,422 @@
+.y3-lab-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.y3-lab-panel {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.y3-lab-panel h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.y3-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.y3-form-stack > label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.y3-form-stack select,
+.y3-form-stack input[type='text'] {
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: 1px solid #cbd5e1;
+  font-size: 13px;
+  background-color: #ffffff;
+}
+
+.y3-inline-input {
+  display: flex;
+  gap: 8px;
+}
+
+.y3-inline-input input {
+  flex: 1;
+}
+
+.y3-check-row {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 8px !important;
+  padding: 8px 10px;
+  border-radius: 7px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+}
+
+.y3-code-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: 'Cascadia Code', 'Fira Code', monospace;
+  font-size: 12.5px;
+}
+
+.y3-lab-placeholder {
+  margin: 0;
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.y3-output-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.y3-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.y3-kpi {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.y3-kpi span {
+  font-size: 11.5px;
+  color: #64748b;
+}
+
+.y3-kpi strong {
+  font-size: 18px;
+  color: #081236;
+}
+
+.y3-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.y3-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.y3-bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background-color: #e2e8f0;
+  overflow: hidden;
+}
+
+.y3-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #081236, #4f46e5);
+}
+
+.y3-cluster-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.y3-cluster-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.y3-http-pill {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.y3-http-pill.ok {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.y3-http-pill.err {
+  background-color: #fef2f2;
+  color: #b91c1c;
+}
+
+.y3-console {
+  margin: 0;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: 'Cascadia Code', 'Fira Code', monospace;
+  font-size: 12px;
+  overflow-x: auto;
+}
+
+.y3-stage-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12.5px;
+}
+
+.y3-stage-row.ok {
+  background-color: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #14532d;
+}
+
+.y3-stage-row.err {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.y3-stage-row strong {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .y3-lab-grid,
+  .y3-kpi-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dark Navy Simulator Components */
+.y3-feature-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  color: #cbd5e1;
+}
+
+.y3-dark-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.y3-progress-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+  color: #93c5fd;
+}
+
+.y3-dark-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.y3-dark-kpi {
+  padding: 12px;
+  border-radius: 9px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.y3-dark-kpi span {
+  font-size: 11.5px;
+  color: #94a3b8;
+}
+
+.y3-dark-kpi strong {
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.y3-dark-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.y3-dark-table th {
+  text-align: left;
+  padding: 8px 10px;
+  background-color: #1e293b;
+  color: #93c5fd;
+  border-bottom: 1px solid #334155;
+}
+
+.y3-dark-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #1e293b;
+  color: #e2e8f0;
+}
+
+.y3-split-sim {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.y3-sim-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.y3-resp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.y3-pipeline-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.y3-stage-card {
+  padding: 12px;
+  border-radius: 9px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.y3-stage-card.ok {
+  border-color: #22c55e;
+  background-color: rgba(22, 163, 74, 0.14);
+}
+
+.y3-stage-card.err {
+  border-color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.14);
+}
+
+.y3-stage-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12.5px;
+  color: #ffffff;
+}
+
+.y3-stage-top span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+}
+
+.y3-stage-card p {
+  margin: 0;
+  font-size: 12px;
+  color: #cbd5e1;
+  line-height: 1.4;
+}
+
+/* Interactive Architecture Canvas */
+.y3-arch-canvas {
+  position: relative;
+  height: 230px;
+  border-radius: 10px;
+  background: radial-gradient(circle, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-color: #091124;
+  border: 1px dashed #334155;
+  overflow: hidden;
+}
+
+.y3-arch-node {
+  position: absolute;
+  width: 145px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: #1e293b;
+  border: 1.5px solid #475569;
+  color: #f8fafc;
+  cursor: grab;
+  user-select: none;
+}
+
+.y3-arch-node.selected {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.25);
+}
+
+.y3-arch-node-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.y3-arch-node-head button {
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.y3-arch-node small {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #93c5fd;
+}
+
+@media (max-width: 900px) {
+  .y3-dark-metrics,
+  .y3-split-sim,
+  .y3-pipeline-grid {
+    grid-template-columns: 1fr;
+  }
+}

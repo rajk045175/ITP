@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Sunset sky gradient: deep violet top -> warm magenta -> fiery orange -> golden horizon -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0.1" y2="1">
+      <stop offset="0%" stop-color="#3b234a" />
+      <stop offset="28%" stop-color="#613358" />
+      <stop offset="50%" stop-color="#9e4d55" />
+      <stop offset="68%" stop-color="#d97b38" />
+      <stop offset="82%" stop-color="#f2a944" />
+      <stop offset="100%" stop-color="#f6c15c" />
+    </linearGradient>
+
+    <!-- Warm sun glow behind the graduates -->
+    <radialGradient id="sunGlow" cx="30%" cy="66%" r="55%">
+      <stop offset="0%" stop-color="#ffe799" stop-opacity="0.95" />
+      <stop offset="22%" stop-color="#f7b348" stop-opacity="0.65" />
+      <stop offset="55%" stop-color="#d66c44" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#4e264a" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Secondary atmospheric horizon haze -->
+    <radialGradient id="horizonGlow" cx="55%" cy="74%" r="50%">
+      <stop offset="0%" stop-color="#f9be58" stop-opacity="0.55" />
+      <stop offset="60%" stop-color="#c45c43" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#3b234a" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Hill silhouette gradient -->
+    <linearGradient id="hillGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c1726" />
+      <stop offset="35%" stop-color="#1d0e1a" />
+      <stop offset="100%" stop-color="#120711" />
+    </linearGradient>
+
+    <!-- Subtle soft atmospheric blur for sun -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+  </defs>
+
+  <!-- Sky base -->
+  <rect width="800" height="900" fill="url(#skyGrad)" />
+  <rect width="800" height="900" fill="url(#sunGlow)" />
+  <rect width="800" height="900" fill="url(#horizonGlow)" />
+
+  <!-- Glowing sun disc diffused behind hill -->
+  <circle cx="245" cy="595" r="78" fill="#ffe599" opacity="0.45" filter="url(#softGlow)" />
+  <circle cx="245" cy="595" r="36" fill="#fff3c4" opacity="0.5" filter="url(#softGlow)" />
+
+  <!-- Rolling hill silhouette -->
+  <path d="M0,715 Q165,622 395,638 Q610,654 800,728 L800,900 L0,900 Z" fill="url(#hillGrad)" />
+
+  <!-- Graduates in silhouette standing on the hill crest -->
+  <g fill="#1d0e1b">
+    <!-- Graduate 1 (far left, leaning) -->
+    <path d="M168,690 L180,625 L196,625 L204,692 Z" />
+    <circle cx="187" cy="613" r="9" />
+    <path d="M180,628 L156,586 L163,582 L185,622 Z" />
+    <path d="M195,628 L208,582 L214,585 L199,630 Z" />
+
+    <!-- Graduate 2 -->
+    <path d="M210,678 L218,608 L236,608 L244,678 Z" />
+    <circle cx="227" cy="596" r="9.5" />
+    <path d="M219,610 L198,566 L205,563 L224,606 Z" />
+    <path d="M235,610 L248,566 L254,569 L240,612 Z" />
+
+    <!-- Graduate 3 (tall center-left, arms wide V) -->
+    <path d="M254,666 L263,592 L285,592 L294,666 Z" />
+    <circle cx="274" cy="579" r="10" />
+    <path d="M264,595 L238,546 L245,542 L270,590 Z" />
+    <path d="M284,595 L304,548 L311,552 L290,598 Z" />
+
+    <!-- Graduate 4 -->
+    <path d="M300,662 L308,598 L326,598 L334,662 Z" />
+    <circle cx="317" cy="586" r="9" />
+    <path d="M309,600 L294,554 L301,551 L315,596 Z" />
+    <path d="M325,600 L338,556 L345,559 L331,602 Z" />
+
+    <!-- Graduate 5 (center) -->
+    <path d="M342,660 L351,590 L372,590 L380,660 Z" />
+    <circle cx="361" cy="577" r="9.5" />
+    <path d="M352,592 L338,542 L345,540 L358,588 Z" />
+    <path d="M370,592 L386,545 L393,548 L376,595 Z" />
+
+    <!-- Graduate 6 (center-right, jumping/reaching high) -->
+    <path d="M392,660 L400,592 L421,592 L429,662 Z" />
+    <circle cx="410" cy="579" r="9.5" />
+    <path d="M401,594 L394,538 L401,537 L407,592 Z" />
+    <path d="M420,594 L436,544 L443,547 L426,597 Z" />
+
+    <!-- Graduate 7 -->
+    <path d="M438,666 L446,600 L465,600 L473,668 Z" />
+    <circle cx="455" cy="588" r="9" />
+    <path d="M447,602 L434,554 L441,552 L453,598 Z" />
+    <path d="M464,602 L480,558 L486,561 L470,605 Z" />
+
+    <!-- Graduate 8 -->
+    <path d="M482,672 L490,606 L510,606 L518,674 Z" />
+    <circle cx="500" cy="594" r="9.5" />
+    <path d="M491,608 L478,560 L485,558 L497,605 Z" />
+    <path d="M509,608 L525,562 L531,565 L515,610 Z" />
+
+    <!-- Graduate 9 -->
+    <path d="M530,680 L539,614 L558,614 L566,682 Z" />
+    <circle cx="548" cy="602" r="9" />
+    <path d="M540,616 L528,570 L535,568 L546,614 Z" />
+    <path d="M557,616 L574,572 L580,575 L563,619 Z" />
+
+    <!-- Graduate 10 (right, exuberant pose) -->
+    <path d="M582,695 L592,624 L612,624 L622,698 Z" />
+    <circle cx="602" cy="611" r="9.5" />
+    <path d="M593,626 L576,580 L583,577 L599,622 Z" />
+    <path d="M611,626 L632,576 L639,580 L617,630 Z" />
+
+    <!-- Graduate 11 (far right, waving) -->
+    <path d="M628,708 L638,640 L656,640 L664,712 Z" />
+    <circle cx="647" cy="628" r="9" />
+    <path d="M639,642 L624,598 L631,595 L645,638 Z" />
+    <path d="M655,642 L674,600 L680,604 L661,645 Z" />
+  </g>
+
+  <!-- Graduation caps (mortarboards) thrown in a graceful arc across the sunset sky -->
+  <g fill="#1c0d1b">
+    <!-- Cap 1 (left low) -->
+    <g transform="translate(178, 520) rotate(-32)">
+      <polygon points="-13,0 0,-6 13,0 0,6" />
+      <rect x="-6" y="2" width="12" height="6" rx="1" />
+      <line x1="10" y1="1" x2="13" y2="11" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 2 (left rising) -->
+    <g transform="translate(215, 442) rotate(-24)">
+      <polygon points="-15,0 0,-7 15,0 0,7" />
+      <rect x="-7" y="2" width="14" height="7" rx="1" />
+      <line x1="11" y1="1" x2="14" y2="12" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 3 -->
+    <g transform="translate(255, 385) rotate(-18)">
+      <polygon points="-14,0 0,-6.5 14,0 0,6.5" />
+      <rect x="-6.5" y="2" width="13" height="6.5" rx="1" />
+      <line x1="-11" y1="1" x2="-13" y2="11" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 4 -->
+    <g transform="translate(302, 342) rotate(-10)">
+      <polygon points="-15,0 0,-7 15,0 0,7" />
+      <rect x="-7" y="2" width="14" height="7" rx="1" />
+      <line x1="11" y1="1" x2="13" y2="12" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 5 (top arc) -->
+    <g transform="translate(352, 318) rotate(-4)">
+      <polygon points="-16,0 0,-7.5 16,0 0,7.5" />
+      <rect x="-7.5" y="2" width="15" height="7" rx="1" />
+      <line x1="12" y1="1" x2="14" y2="12" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 6 (apex) -->
+    <g transform="translate(405, 310) rotate(5)">
+      <polygon points="-16,0 0,-7.5 16,0 0,7.5" />
+      <rect x="-7.5" y="2" width="15" height="7" rx="1" />
+      <line x1="-12" y1="1" x2="-14" y2="12" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 7 -->
+    <g transform="translate(460, 322) rotate(14)">
+      <polygon points="-15,0 0,-7 15,0 0,7" />
+      <rect x="-7" y="2" width="14" height="7" rx="1" />
+      <line x1="11" y1="1" x2="13" y2="12" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 8 -->
+    <g transform="translate(514, 348) rotate(22)">
+      <polygon points="-15,0 0,-7 15,0 0,7" />
+      <rect x="-7" y="2" width="14" height="7" rx="1" />
+      <line x1="11" y1="1" x2="14" y2="12" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 9 -->
+    <g transform="translate(564, 392) rotate(30)">
+      <polygon points="-14,0 0,-6.5 14,0 0,6.5" />
+      <rect x="-6.5" y="2" width="13" height="6.5" rx="1" />
+      <line x1="-10" y1="1" x2="-12" y2="11" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 10 -->
+    <g transform="translate(606, 448) rotate(38)">
+      <polygon points="-14,0 0,-6.5 14,0 0,6.5" />
+      <rect x="-6.5" y="2" width="13" height="6.5" rx="1" />
+      <line x1="10" y1="1" x2="13" y2="11" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+
+    <!-- Cap 11 (right lower) -->
+    <g transform="translate(642, 514) rotate(26)">
+      <polygon points="-13,0 0,-6 13,0 0,6" />
+      <rect x="-6" y="2" width="12" height="6" rx="1" />
+      <line x1="9" y1="1" x2="11" y2="10" stroke="#1c0d1b" stroke-width="1.6" />
+    </g>
+  </g>
+</svg>

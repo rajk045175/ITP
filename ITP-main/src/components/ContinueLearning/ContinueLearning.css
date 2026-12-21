@@ -1,0 +1,101 @@
+.continue-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.continue-inner {
+  flex: 1;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.continue-course-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.continue-thumb {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  background: #e0e7ff;
+  color: var(--primary-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.continue-info {
+  min-width: 0;
+}
+
+.continue-course-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.continue-lesson-name {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.continue-dot {
+  margin: 0 3px;
+}
+
+.continue-module {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.continue-progress-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.continue-progress-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.continue-progress-track {
+  flex: 1;
+  height: 7px;
+  background: #dbeafe;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.continue-progress-fill {
+  height: 100%;
+  background: var(--primary-blue);
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.continue-progress-pct {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+  min-width: 34px;
+}
+
+.continue-btn {
+  flex-shrink: 0;
+  padding: 8px 14px;
+}

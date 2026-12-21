@@ -1,0 +1,421 @@
+.leaderboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lb-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.lb-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lb-title-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--primary-blue-soft);
+  color: var(--primary-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lb-header-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lb-timeframe-pills {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* My Ranking Summary */
+.lb-my-summary {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.lb-summary-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lb-summary-card.accent-blue {
+  border-color: var(--primary-blue-border);
+  background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+}
+
+.lb-sum-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.lb-sum-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+.lb-sum-icon.amber {
+  background: #fef3c7;
+  color: #d97706;
+}
+.lb-sum-icon.indigo {
+  background: #e0e7ff;
+  color: #4f46e5;
+}
+.lb-sum-icon.teal {
+  background: #ccfbf1;
+  color: #0d9488;
+}
+.lb-sum-icon.purple {
+  background: #f3e8ff;
+  color: #7c3aed;
+}
+
+.lb-sum-label {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.lb-sum-val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 2px;
+}
+
+/* Top 3 Podium */
+.lb-scoring-hint {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.lb-podium-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  align-items: end;
+  padding-top: 8px;
+}
+
+.lb-podium-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  background: var(--bg-subtle);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.lb-podium-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.lb-podium-card.tier-gold {
+  background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+  border-color: #fcd34d;
+  padding: 24px 16px;
+  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.14);
+}
+
+.lb-podium-card.tier-silver {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  border-color: #cbd5e1;
+}
+
+.lb-podium-card.tier-bronze {
+  background: linear-gradient(180deg, #fff7ed 0%, #ffffff 100%);
+  border-color: #fdba74;
+}
+
+.lb-podium-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.tier-gold .lb-podium-badge {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.tier-silver .lb-podium-badge {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.tier-bronze .lb-podium-badge {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.lb-podium-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 4px;
+}
+
+.lb-podium-avatar.tier-gold {
+  width: 66px;
+  height: 66px;
+  font-size: 20px;
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.lb-podium-avatar.tier-silver {
+  background: linear-gradient(135deg, #94a3b8 0%, #64748b 100%);
+}
+
+.lb-podium-avatar.tier-bronze {
+  background: linear-gradient(135deg, #fb923c 0%, #c2410c 100%);
+}
+
+.lb-podium-name {
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lb-dept-pill {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--primary-blue);
+  background: var(--primary-blue-soft);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+.lb-podium-points {
+  margin-top: 4px;
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.lb-podium-points strong {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.lb-podium-points span {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+/* Ranking Table */
+.lb-table-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lb-table-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.lb-dept-pills {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.lb-table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+}
+
+.lb-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+}
+
+.lb-table th {
+  background: var(--bg-subtle);
+  padding: 11px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.lb-table th:nth-child(2) {
+  text-align: left;
+}
+
+.lb-table td {
+  padding: 11px 14px;
+  font-size: 13px;
+  text-align: center;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-primary);
+}
+
+.lb-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.lb-current-user-row {
+  background: #eff6ff !important;
+}
+
+.lb-rank-badge {
+  display: inline-block;
+  min-width: 34px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: var(--bg-muted);
+}
+
+.lb-rank-badge.gold {
+  background: #fef3c7;
+  color: #b45309;
+}
+.lb-rank-badge.silver {
+  background: #e2e8f0;
+  color: #334155;
+}
+.lb-rank-badge.bronze {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.lb-student-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+}
+
+.lb-mini-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--primary-blue-soft);
+  color: var(--primary-blue);
+  font-size: 11.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.lb-student-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lb-reg-no {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.lb-you-pill {
+  font-size: 10px;
+  font-weight: 700;
+  color: #ffffff;
+  background: var(--primary-blue);
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.lb-points-cell {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+.lb-empty-row {
+  padding: 28px 16px !important;
+  color: var(--text-muted) !important;
+}
+
+@media (max-width: 1150px) {
+  .lb-my-summary {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  .lb-podium-grid {
+    grid-template-columns: 1fr;
+  }
+  .lb-my-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .lb-my-summary {
+    grid-template-columns: 1fr;
+  }
+}

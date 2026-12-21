@@ -1,0 +1,336 @@
+.pf-lang-count {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+}
+
+.fy-tab-btn.active .pf-lang-count {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.pf-lang-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pf-lang-banner-right {
+  min-width: 260px;
+  flex: 1;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pf-progress-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.pf-workspace-grid {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.pf-topic-sidebar {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pf-sidebar-heading {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.pf-topic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pf-topic-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.pf-topic-item:hover {
+  background: var(--primary-blue-soft);
+  border-color: var(--primary-blue-border);
+}
+
+.pf-topic-item.active {
+  background: var(--primary-blue);
+  color: #ffffff;
+}
+
+.pf-topic-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.08);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.pf-topic-item.active .pf-topic-num {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.pf-topic-name {
+  flex: 1;
+}
+
+.pf-done-icon {
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.pf-topic-item.active .pf-done-icon {
+  color: #ffffff;
+}
+
+.pf-quiz-trigger {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 9px;
+  border: 1px dashed var(--primary-blue);
+  background: var(--primary-blue-soft);
+  color: var(--primary-blue);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pf-quiz-trigger.active {
+  background: var(--primary-blue);
+  color: #ffffff;
+  border-style: solid;
+}
+
+.pf-lesson-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pf-lesson-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pf-lesson-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 6px 0 0;
+  color: var(--text-primary);
+}
+
+.pf-explanation {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.pf-section-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.pf-exercise-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pf-hint-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #b45309;
+  background: #fef3c7;
+  border: 1px solid #fde68a;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pf-exercise-prompt {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin: 0 0 10px;
+}
+
+.pf-code-editor {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #f8fafc;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.55;
+  padding: 12px 14px;
+  resize: vertical;
+}
+
+.pf-editor-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.pf-console-box,
+.pf-html-preview {
+  margin-top: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.pf-console-title {
+  background: var(--bg-subtle);
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pf-console-lines {
+  margin: 0;
+  padding: 12px;
+  background: #1e293b;
+  color: #a7f3d0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12.5px;
+  white-space: pre-wrap;
+}
+
+.pf-preview-frame {
+  width: 100%;
+  height: 120px;
+  border: none;
+  background: #ffffff;
+}
+
+.pf-quiz-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pf-quiz-card {
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 14px;
+  background: var(--bg-subtle);
+}
+
+.pf-quiz-q {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.pf-quiz-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pf-quiz-opt {
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pf-quiz-opt.selected {
+  border-color: var(--primary-blue);
+  background: var(--primary-blue-soft);
+  font-weight: 600;
+}
+
+.pf-quiz-opt.correct {
+  border-color: #16a34a;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pf-quiz-opt.wrong {
+  border-color: #dc2626;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.pf-quiz-exp {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.pf-quiz-actions {
+  margin-top: 14px;
+}
+
+@media (max-width: 860px) {
+  .pf-workspace-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pf-quiz-options {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,264 @@
+.neopat-card,
+.neocolab-card,
+.solved-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.neopat-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 8px 4px;
+}
+
+.neopat-shield {
+  width: 90px;
+  height: 98px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border: 2px solid #e2e8f0;
+  border-radius: 10px 10px 44px 44px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.shield-caption {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.shield-score {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.neopat-level-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.neopat-level-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.neopat-level-text {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: #b45309;
+}
+
+.neopat-percentile {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.info-tooltip-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.info-icon-btn {
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  border-radius: 50%;
+}
+
+.info-icon-btn:hover {
+  color: var(--primary-blue);
+  background: var(--primary-blue-soft);
+}
+
+.np-tooltip-box {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 11.5px;
+  line-height: 1.45;
+  padding: 9px 11px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-dropdown);
+  z-index: 300;
+}
+
+.np-tooltip-box span {
+  display: block;
+  margin-top: 5px;
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+/* Neo-Colab Empty State */
+.neocolab-empty {
+  flex: 1;
+  background: var(--bg-subtle);
+  border: 1px dashed #d5dde8;
+  border-radius: var(--radius-md);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.neocolab-empty-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2px;
+}
+
+.neocolab-empty-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.neocolab-empty-sub {
+  font-size: 11.5px;
+  color: var(--text-light);
+  max-width: 240px;
+  line-height: 1.4;
+}
+
+/* Solved Questions */
+.solved-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.solved-donut-wrap {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+}
+
+.solved-donut-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.solved-donut-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.solved-donut-center strong {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.solved-donut-center span {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.solved-bars {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.difficulty-row {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.difficulty-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.difficulty-label {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.difficulty-count {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.difficulty-track {
+  width: 100%;
+  height: 7px;
+  background: var(--bg-muted);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.difficulty-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.difficulty-tooltip {
+  position: absolute;
+  right: 0;
+  top: -22px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 10.5px;
+  padding: 3px 7px;
+  border-radius: 5px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 20;
+}
+
+@media (max-width: 520px) {
+  .solved-body {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .solved-donut-wrap {
+    margin: 0 auto;
+  }
+}

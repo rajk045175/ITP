@@ -1,0 +1,2 @@
+ALTER TABLE users
+ADD COLUMN year_confirmed INTEGER NOT NULL DEFAULT 1;

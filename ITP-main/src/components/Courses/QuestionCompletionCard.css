@@ -1,0 +1,106 @@
+.q-completion-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.q-completion-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.q-donut-wrap {
+  position: relative;
+  width: 142px;
+  height: 142px;
+  flex-shrink: 0;
+}
+
+.q-donut-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.q-donut-slice {
+  cursor: pointer;
+  transition: stroke-width 0.16s ease;
+}
+
+.q-donut-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  text-align: center;
+  padding: 0 12px;
+}
+
+.q-donut-center strong {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.15;
+}
+
+.q-donut-center span {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.q-legend-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.q-legend-row {
+  display: grid;
+  grid-template-columns: 10px 1fr auto auto;
+  align-items: center;
+  gap: 9px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.q-legend-row:hover,
+.q-legend-row.active {
+  background: var(--bg-subtle);
+}
+
+.q-legend-label {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.q-legend-pct {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.q-legend-count {
+  color: var(--text-muted);
+  font-size: 12px;
+  min-width: 36px;
+  text-align: right;
+}
+
+@media (max-width: 520px) {
+  .q-completion-body {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .q-donut-wrap {
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,60 @@
+﻿:root {
+  /* Core NeoPAT Brand Colors */
+  --sidebar-bg: #081236;
+  --sidebar-hover: rgba(255, 255, 255, 0.08);
+  --sidebar-active-bg: #2563eb;
+  --sidebar-text: #cbd5e1;
+  --sidebar-text-active: #ffffff;
+
+  --primary-blue: #2563eb;
+  --primary-blue-hover: #1d4ed8;
+  --primary-blue-soft: #eff6ff;
+  --primary-blue-border: #bfdbfe;
+
+  /* Surfaces & Backgrounds */
+  --bg-dashboard: #f4f6fa;
+  --bg-card: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-muted: #f1f5f9;
+
+  /* Borders & Shadows */
+  --border-color: #e5e9f2;
+  --border-light: #edf1f7;
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+  --shadow-card-hover: 0 6px 18px rgba(15, 23, 42, 0.07);
+  --shadow-dropdown: 0 10px 25px rgba(15, 23, 42, 0.12);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --text-light: #9ca3af;
+
+  /* Status & Chart Colors */
+  --easy-green: #22c55e;
+  --easy-green-soft: #dcfce7;
+  --medium-amber: #f59e0b;
+  --medium-amber-soft: #fef3c7;
+  --hard-red: #ef4444;
+  --hard-red-soft: #fee2e2;
+  --purple-accent: #7c3aed;
+  --purple-soft: #f3e8ff;
+
+  /* Contribution Heatmap Greens */
+  --contrib-0: #eef2f6;
+  --contrib-1: #bbf7d0;
+  --contrib-2: #4ade80;
+  --contrib-3: #16a34a;
+  --contrib-4: #15803d;
+
+  /* Layout Dimensions */
+  --sidebar-width: 60px;
+  --header-height: 60px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --transition-fast: 0.18s ease;
+}
